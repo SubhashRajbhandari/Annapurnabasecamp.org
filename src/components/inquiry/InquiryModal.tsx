@@ -128,7 +128,7 @@ export const InquiryModal: React.FC<InquiryModalProps> = ({
               <div>
                 <h4 className="text-xl font-black text-slate-900">Namaste, {fullName}!</h4>
                 <p className="text-sm text-slate-600 mt-1.5 max-w-md mx-auto">
-                  Your query regarding <span className="font-bold text-slate-800">&ldquo;{topic}&rdquo;</span> has been sent to our Expedition Command at <span className="font-semibold text-slate-800">subhash.link123@gmail.com</span>.
+                  Your query regarding <span className="font-bold text-slate-800">&ldquo;{topic}&rdquo;</span> has been sent directly to our Expedition Command.
                 </p>
                 <div className="mt-4 p-3.5 bg-slate-50 rounded-2xl border border-slate-200 text-xs text-slate-600 max-w-sm mx-auto">
                   <span>We will reply directly to </span>

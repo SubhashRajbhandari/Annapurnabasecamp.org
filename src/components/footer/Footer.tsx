@@ -129,7 +129,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenInquiry }) => {
               </div>
               <div className="flex items-center gap-2 text-white font-medium">
                 <Mail className="w-3.5 h-3.5 text-sky-400 shrink-0" />
-                <a href="mailto:subhash.link123@gmail.com" className="hover:text-sky-300 transition-colors">subhash.link123@gmail.com</a>
+                <a href="mailto:expedition@annapurnabasecamp.org" className="hover:text-sky-300 transition-colors">expedition@annapurnabasecamp.org</a>
               </div>
               {onOpenInquiry && (
                 <button

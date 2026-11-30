@@ -199,7 +199,7 @@ export async function sendBookingNotificationEmail(
   const mailtoBody = encodeURIComponent(
     `Booking Ref: ${data.bookingCode}\nLead Name: ${data.fullName}\nEmail: ${data.email}\nPhone: ${data.phone}\nTier: ${data.tier}\nGroup Size: ${data.groupSize}\nDate: ${data.startDate}\nTotal: ${data.currency} ${data.totalPrice}`
   );
-  const fallbackMailtoUrl = `mailto:${TARGET_EMAIL}?subject=${encodeURIComponent(subject)}&body=${mailtoBody}`;
+  const fallbackMailtoUrl = `mailto:expedition@annapurnabasecamp.org?subject=${encodeURIComponent(subject)}&body=${mailtoBody}`;
 
   return {
     success: dispatchResult.success,
@@ -266,11 +266,11 @@ export async function sendGeneralInquiryEmail(
   const mailtoBody = encodeURIComponent(
     `Name: ${data.fullName}\nEmail: ${data.email}\nPhone: ${data.phone || 'N/A'}\nTopic: ${data.topic}\nSeason: ${data.preferredSeason || 'N/A'}\n\nMessage:\n${data.message}`
   );
-  const fallbackMailtoUrl = `mailto:${TARGET_EMAIL}?subject=${encodeURIComponent(subject)}&body=${mailtoBody}`;
+  const fallbackMailtoUrl = `mailto:expedition@annapurnabasecamp.org?subject=${encodeURIComponent(subject)}&body=${mailtoBody}`;
 
   return {
     success: dispatchResult.success,
-    message: dispatchResult.success ? 'Inquiry dispatched to subhash.link123@gmail.com' : (dispatchResult.error || 'Email dispatch failed'),
+    message: dispatchResult.success ? 'Inquiry dispatched to Expedition Command' : (dispatchResult.error || 'Email dispatch failed'),
     fallbackMailtoUrl
   };
 }
